@@ -55,3 +55,17 @@ Claude 的普通中转默认使用 `claude-fable-5-1` 这类请求名；OpenRout
 检测不符不等于中转站故意替换模型，也可能与上游路由变化、服务降级或基准局限有关；本工具不能单独判定原因。[社区讨论](https://linux.do/t/topic/2811197) 提供经验背景，不是已证实的归因。
 
 更多：[使用说明](docs/USAGE_CN.md) · [技术与限制](TECHNICAL_REPORT_CN.md) · [制作基准](docs/BASELINES_CN.md) · [4.5.4变化](docs/CHANGELOG_CN.md)
+
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Aggregate** | Cluster of domain entities treated as one unit |
+| **Repository** | Data access abstraction — Spring Data interface |
+| **DTO** | Data Transfer Object — shape for API I/O |
+| **Entity** | Persistent domain object (JPA `@Entity`) |
+| **Service** | Business logic layer |
+| **Controller** | HTTP endpoint handler |
+| **Persistence** | Database/storage concerns |
+| **Projection** | Optimized read model for specific queries |
